@@ -1,6 +1,6 @@
 # Política de Privacidade do Mercado Verde
 
-**Última atualização:** 09 de dezembro de 2026
+**Última atualização:** 23 de dezembro de 2026
 
 Esta política explica quais dados o aplicativo **Mercado Verde** coleta, para que usa, com quem compartilha e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
 
@@ -23,8 +23,8 @@ O Mercado Verde é um aplicativo para registrar negociações entre compradores 
 **Dados gerados pelo uso**
 - **Código de usuário:** um código de 6 dígitos que identifica você para a outra parte da negociação.
 - **Sessão:** dados técnicos para manter você conectado, por aparelho.
-- **Notificações:** o identificador do seu aparelho para envio de notificações (token de push), a plataforma (Android) e as suas preferências de notificação.
-- **Assinatura:** o plano que você assinou, o status e as datas de vigência, obtidos da Google Play. Não temos acesso aos dados do seu cartão ou da sua forma de pagamento.
+- **Notificações:** o identificador do seu aparelho para envio de notificações (token de push), a plataforma (Android ou iOS) e as suas preferências de notificação.
+- **Assinatura:** o plano que você assinou, o status e as datas de vigência, obtidos da Google Play ou da App Store. Não temos acesso aos dados do seu cartão ou da sua forma de pagamento.
 - **Segurança:** contagem de tentativas de acesso para evitar abuso. Esses controles usam identificadores transformados em código (hash), e não o dado original.
 
 **O que não coletamos:** localização, contatos, fotos, microfone, câmera nem documentos de identidade. O aplicativo também não usa serviços de publicidade nem de análise de uso (analytics) de terceiros.
@@ -47,6 +47,7 @@ Não vendemos seus dados e não os usamos para publicidade.
 
 - **A outra parte da negociação:** ela vê seu nome, seu código de usuário e os dados da negociação em comum. Você escolhe com quem negociar.
 - **Google (Google Play e Firebase Cloud Messaging):** processa a assinatura e entrega as notificações no Android.
+- **Apple (App Store e serviço de notificações da Apple):** processa a assinatura e entrega as notificações no iPhone.
 - **Expo:** serviço que intermedia o envio das notificações.
 - **Resend:** envia os e-mails de recuperação de PIN. Recebe seu e-mail e o código.
 - **Provedor de hospedagem:** Hostinger, onde o servidor e o banco de dados ficam, em um datacenter no Brasil (Campinas).
@@ -66,7 +67,7 @@ Pela LGPD (art. 18), você pode pedir: confirmação de que tratamos seus dados;
 
 - **Corrigir dados:** na tela de Perfil do app.
 - **Desligar notificações:** na tela de Perfil.
-- **Excluir a conta:** na tela de Perfil, na opção de exclusão. Se você tem assinatura ativa, **cancele-a antes na Google Play**, pois a exclusão da conta não cancela a cobrança na loja.
+- **Excluir a conta:** na tela de Perfil, na opção de exclusão. Se você tem assinatura ativa, **cancele-a antes na loja onde assinou (Google Play ou App Store)**, pois a exclusão da conta não cancela a cobrança na loja.
 - **Excluir a conta sem conseguir abrir o app:** peça pelo suporte via WhatsApp (tela de Perfil do app) ou pelo e-mail de contato da seção 1, informando o telefone ou o e-mail cadastrado. Atendemos o pedido no prazo da lei.
 - **Outros pedidos:** pelo e-mail de contato da seção 1. Respondemos no prazo da lei.
 
